@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-react-app-foundation",
+  "iv": "u9z8_ebYAclQT_Bk",
+  "authTag": "Vjsni390uJgjq1jTpywXTg",
+  "ciphertext": "bnPiSZ9PYf3jWqYkM4VsUw3u6zRayb89cYZElmrgu6QxS-hs940lYHUGQh4budP5z4NTqKPbNx8oA_TN-gax6nEtrnjiCEKFgTnG_HKW4WaAt_iHdVxVAXv9q70Hm0kp5qhh4zhjUCEBw5uqfoi0eGY7v0NSBpSufoADa2_RqTdlwJ-qQXsBkYyLs3MoY1qJczkmlDsp5fbklMCOhc-sR2Tzv8-D9G7I6azB0lBDFEP-zuOLah1bpNSsz1885JlzkHavqG32D8_gF2WtQf11Zd3b2bl0zxeY3ri-ecI1QBZW9QNJIrte5CyPVUni5Uj8VSYfMPIL28Y5D1BpOt6B9kDjLFYmaoEZG0f5dQ534fXdlcP-mRR7gi7rHFPOtAYR8bnPM7y00kw1RnGq6mDJZmlgKJxzdMkigXBFJirfxovmqNyoxNqRfftBIOFUu40iuGhFmW-YlYAdhF7VY0V2ODBOAjbpeKn_dpPdLwd7H621LEuAKueqCt-diglbZvgqb0otQCW05iryiA09N6vI8Tjo0fC-djgzGghfZ85JQ39YALxQ1VjahGFcupxvhV8-hPTq-21Cid9l6RoM9U6xIHJ7ig5Js6ekY3cV1H-UXgr12AXcLE_fkPjHdrLnWQJ-f3reJ3PlDynsWo9uhi9o5DDIB7Di777d4pzkTgHyS8ve6Y9B4hzIdRyooWrvN1a0CfWIlXM08C3VksGnPSzBR-SLfbAUnaBEAxUhiHIvApR0AWnrMfNIognv9JqUQg",
+  "encryptedAt": "2026-12-11T10:34:27.664Z"
+}
